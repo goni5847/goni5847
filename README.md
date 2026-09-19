@@ -1,2 +1,1 @@
-![Goni5847's GitHub stats](https://github-readme-stats.vercel.app/api?username=goni5847&show_icons=true&theme=transparent)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github)
