@@ -12,7 +12,7 @@ gonmonfon@gmail.com
 - Focused on operating systems, particularly systems programming, which I'm learning alongside Rust
 - Interested in DevSecOps, with experience using SAST and DAST tools
 - Strong interest in machine learning
-- Recently started exploring infrastructure, including repurposing older hardware: I believe any device can be given a new use
+- Recently started exploring infrastructure, including repurposing older hardware
 - Experimenting with game development in Godot and Unity
 
 ## Stack I've used
