@@ -54,7 +54,7 @@ gonmonfon@gmail.com
 <div align="center">
 
 <img width="100%" alt="Contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=goni5847&theme=github_dark">
-<img width="49.5%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=goni5847&theme=github_dark">
+<img width="49.5%" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github&layout=compact&card_width=280&border_color=2e343b&disable_animations=true">
 <img width="49.5%" alt="Commits by hour of day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=goni5847&theme=github_dark&utcOffset=0">
 <img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=goni5847&theme=github-dark-blue&border=2e343b&card_width=700&card_height=200&disable_animations=true">
 
