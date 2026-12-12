@@ -51,7 +51,7 @@ gonmonfon@gmail.com
 
 <div align="center">
 
-[![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github&layout=compact)](https://github.com/goni5847?tab=repositories)
-![Contribution streak](https://streak-stats.demolab.com?user=goni5847&theme=github-dark-blue)
+<a href="https://github.com/goni5847?tab=repositories"><img height="165" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github&layout=compact"></a>
+<img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com?user=goni5847&theme=github-dark-blue&border=3d444d">
 
 </div>
