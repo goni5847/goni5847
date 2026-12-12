@@ -1,14 +1,21 @@
 <div align="center">
 
-# Hi, I'm Goni 👋
+![Hi, I'm Goni](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1f6feb&text=Hi%2C%20I%27m%20Goni&fontColor=ffffff&fontSize=48&fontAlignY=35)
 
 ![MSc Software Engineering at the University of Aveiro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=MSc+Software+Engineering+student;University+of+Aveiro%2C+Portugal)
-
-I'm interested in systems programming.
 
 📫 gonmonfon@gmail.com
 
 </div>
+
+## 👨‍💻 About me
+
+- 🎓 MSc student in Software Engineering at the University of Aveiro
+- ⚙️ Really into operating systems, especially systems programming, which I'm learning alongside Rust
+- 🔐 I enjoy DevSecOps and have worked with SAST and DAST tools
+- 🤖 Very keen on machine learning
+- ♻️ Infrastructure is a recent discovery. I like giving old devices a new life: I believe any device can be repurposed for anything
+- 🎮 Trying out game development with Godot and Unity
 
 ## 🧰 Stack I've used
 
@@ -36,12 +43,15 @@ I'm interested in systems programming.
 
 ![Godot, Unity](https://skillicons.dev/icons?i=godot,unity)
 
+**Security:** SonarQube · CodeQL · OWASP ZAP · OWASP Dependency-Check · DFIR-IRIS · MISP
+
 **Testing:** JUnit · Cucumber · Playwright · Selenium · Testcontainers · pytest
 
-## 📊 Top languages
+## 📊 GitHub activity
 
 <div align="center">
 
-[![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github&layout=compact&hide_title=true)](https://github.com/goni5847?tab=repositories)
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs?username=goni5847&langs_count=5&theme=dark_github&layout=compact)](https://github.com/goni5847?tab=repositories)
+![Contribution streak](https://streak-stats.demolab.com?user=goni5847&theme=github-dark-blue)
 
 </div>
