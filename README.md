@@ -19,33 +19,92 @@ gonmonfon@gmail.com
 
 ## Stack I've used
 
-**Languages** (also MIPS assembly)
+### Languages
 
-![Python, Java, Rust, C, TypeScript, JavaScript, Bash, MATLAB](https://skillicons.dev/icons?i=py,java,rust,c,ts,js,bash,matlab)
+| | Name | What it is |
+|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=py" width="32" alt=""> | **Python** | General-purpose language for scripting, backends and machine learning |
+| <img src="https://skillicons.dev/icons?i=java" width="32" alt=""> | **Java** | Object-oriented language that runs on the JVM |
+| <img src="https://skillicons.dev/icons?i=rust" width="32" alt=""> | **Rust** | Systems language with memory safety and no garbage collector |
+| <img src="https://skillicons.dev/icons?i=c" width="32" alt=""> | **C** | Low-level language used for operating systems and embedded software |
+|  | **MIPS assembly** | Low-level programming for the MIPS processor architecture |
+| <img src="https://skillicons.dev/icons?i=ts" width="32" alt=""> | **TypeScript** | JavaScript with static types |
+| <img src="https://skillicons.dev/icons?i=js" width="32" alt=""> | **JavaScript** | The language of the web |
+| <img src="https://skillicons.dev/icons?i=bash" width="32" alt=""> | **Bash** | Unix shell and scripting language |
+| <img src="https://skillicons.dev/icons?i=matlab" width="32" alt=""> | **MATLAB** | Environment for numerical computing |
 
-**Backend and frontend**
+### Backend and frontend
 
-![Spring Boot, FastAPI, Flask, React, Next.js, Vite, Tailwind CSS, Android Studio](https://skillicons.dev/icons?i=spring,fastapi,flask,react,nextjs,vite,tailwind,androidstudio)
+| | Name | What it is |
+|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=spring" width="32" alt=""> | **Spring Boot** | Java framework for web services and APIs |
+| <img src="https://skillicons.dev/icons?i=fastapi" width="32" alt=""> | **FastAPI** | Python framework for typed APIs |
+| <img src="https://skillicons.dev/icons?i=flask" width="32" alt=""> | **Flask** | Lightweight Python web framework |
+| <img src="https://skillicons.dev/icons?i=react" width="32" alt=""> | **React** | Library for building user interfaces |
+| <img src="https://skillicons.dev/icons?i=nextjs" width="32" alt=""> | **Next.js** | React framework with server-side rendering |
+| <img src="https://skillicons.dev/icons?i=vite" width="32" alt=""> | **Vite** | Frontend build tool and development server |
+| <img src="https://skillicons.dev/icons?i=tailwind" width="32" alt=""> | **Tailwind CSS** | Utility-first CSS framework |
+| <img src="https://skillicons.dev/icons?i=androidstudio" width="32" alt=""> | **Android Studio** | IDE for building Android apps |
 
-**Data and machine learning**
+### Data and machine learning
 
-![PostgreSQL, Elasticsearch, RabbitMQ, TensorFlow, scikit-learn, OpenCV](https://skillicons.dev/icons?i=postgres,elasticsearch,rabbitmq,tensorflow,sklearn,opencv)
+| | Name | What it is |
+|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=postgres" width="32" alt=""> | **PostgreSQL** | Relational database |
+| <img src="https://skillicons.dev/icons?i=elasticsearch" width="32" alt=""> | **Elasticsearch** | Search and analytics engine |
+| <img src="https://skillicons.dev/icons?i=rabbitmq" width="32" alt=""> | **RabbitMQ** | Message broker for communication between services |
+| <img src="https://skillicons.dev/icons?i=tensorflow" width="32" alt=""> | **TensorFlow** | Framework for training neural networks |
+| <img src="https://skillicons.dev/icons?i=sklearn" width="32" alt=""> | **scikit-learn** | Library for classical machine learning |
+| <img src="https://skillicons.dev/icons?i=opencv" width="32" alt=""> | **OpenCV** | Computer vision library |
 
-**DevOps and infrastructure**
+### DevOps and infrastructure
 
-![Docker, Terraform, Azure, Nginx, Prometheus, Grafana](https://skillicons.dev/icons?i=docker,terraform,azure,nginx,prometheus,grafana)
+| | Name | What it is |
+|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=docker" width="32" alt=""> | **Docker** | Packages and runs applications in containers |
+| <img src="https://skillicons.dev/icons?i=terraform" width="32" alt=""> | **Terraform** | Defines infrastructure as code |
+| <img src="https://skillicons.dev/icons?i=azure" width="32" alt=""> | **Azure** | Microsoft's cloud platform |
+| <img src="https://skillicons.dev/icons?i=nginx" width="32" alt=""> | **Nginx** | Web server and reverse proxy |
+| <img src="https://skillicons.dev/icons?i=prometheus" width="32" alt=""> | **Prometheus** | Metrics collection and alerting |
+| <img src="https://skillicons.dev/icons?i=grafana" width="32" alt=""> | **Grafana** | Dashboards for monitoring data |
 
-**Development environment**
+### Development environment
 
-![Linux, Arch Linux, Neovim, Git](https://skillicons.dev/icons?i=linux,arch,neovim,git)
+| | Name | What it is |
+|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=linux" width="32" alt=""> | **Linux** | Open-source operating system kernel |
+| <img src="https://skillicons.dev/icons?i=arch" width="32" alt=""> | **Arch Linux** | Rolling-release Linux distribution |
+| <img src="https://skillicons.dev/icons?i=neovim" width="32" alt=""> | **Neovim** | Keyboard-driven text editor |
+| <img src="https://skillicons.dev/icons?i=git" width="32" alt=""> | **Git** | Version control |
 
-**Game development** (small experiments)
+### Security
 
-![Godot, Unity](https://skillicons.dev/icons?i=godot,unity)
+| Name | What it is |
+|---|---|
+| **SonarQube** | Static analysis of code quality and security |
+| **CodeQL** | Static analysis that queries code to find vulnerabilities |
+| **OWASP ZAP** | Dynamic security scanner for web applications |
+| **OWASP Dependency-Check** | Finds known vulnerabilities in dependencies |
+| **DFIR-IRIS** | Case management for incident response |
+| **MISP** | Platform for sharing threat intelligence |
 
-**Security:** SonarQube · CodeQL · OWASP ZAP · OWASP Dependency-Check · DFIR-IRIS · MISP
+### Testing
 
-**Testing:** JUnit · Cucumber · Playwright · Selenium · Testcontainers · pytest
+| Name | What it is |
+|---|---|
+| **JUnit** | Unit testing for Java |
+| **Cucumber** | Behaviour-driven tests written in plain language |
+| **Playwright** | Browser automation for end-to-end tests |
+| **Selenium** | Browser automation for web testing |
+| **Testcontainers** | Runs real services in containers during tests |
+| **pytest** | Testing framework for Python |
+
+### Game development (small experiments)
+
+| | Name | What it is |
+|:-:|---|---|
+| <img src="https://skillicons.dev/icons?i=godot" width="32" alt=""> | **Godot** | Open-source game engine |
+| <img src="https://skillicons.dev/icons?i=unity" width="32" alt=""> | **Unity** | Game engine using C# |
 
 ## GitHub activity
 
