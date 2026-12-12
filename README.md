@@ -19,92 +19,75 @@ gonmonfon@gmail.com
 
 ## Stack I've used
 
-### Languages
+**Languages**
 
-| | Name | What it is |
-|:-:|---|---|
-| <img src="https://skillicons.dev/icons?i=py" width="32" alt=""> | **Python** | General-purpose language for scripting, backends and machine learning |
-| <img src="https://skillicons.dev/icons?i=java" width="32" alt=""> | **Java** | Object-oriented language that runs on the JVM |
-| <img src="https://skillicons.dev/icons?i=rust" width="32" alt=""> | **Rust** | Systems language with memory safety and no garbage collector |
-| <img src="https://skillicons.dev/icons?i=c" width="32" alt=""> | **C** | Low-level language used for operating systems and embedded software |
-|  | **MIPS assembly** | Low-level programming for the MIPS processor architecture |
-| <img src="https://skillicons.dev/icons?i=ts" width="32" alt=""> | **TypeScript** | JavaScript with static types |
-| <img src="https://skillicons.dev/icons?i=js" width="32" alt=""> | **JavaScript** | The language of the web |
-| <img src="https://skillicons.dev/icons?i=bash" width="32" alt=""> | **Bash** | Unix shell and scripting language |
-| <img src="https://skillicons.dev/icons?i=matlab" width="32" alt=""> | **MATLAB** | Environment for numerical computing |
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=4B8BBE)
+![Java](https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=F89820)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![MIPS Assembly](https://img.shields.io/badge/MIPS%20Assembly-161b22?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Bash](https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
+![MATLAB](https://img.shields.io/badge/MATLAB-161b22?style=for-the-badge)
 
-### Backend and frontend
+**Backend and frontend**
 
-| | Name | What it is |
-|:-:|---|---|
-| <img src="https://skillicons.dev/icons?i=spring" width="32" alt=""> | **Spring Boot** | Java framework for web services and APIs |
-| <img src="https://skillicons.dev/icons?i=fastapi" width="32" alt=""> | **FastAPI** | Python framework for typed APIs |
-| <img src="https://skillicons.dev/icons?i=flask" width="32" alt=""> | **Flask** | Lightweight Python web framework |
-| <img src="https://skillicons.dev/icons?i=react" width="32" alt=""> | **React** | Library for building user interfaces |
-| <img src="https://skillicons.dev/icons?i=nextjs" width="32" alt=""> | **Next.js** | React framework with server-side rendering |
-| <img src="https://skillicons.dev/icons?i=vite" width="32" alt=""> | **Vite** | Frontend build tool and development server |
-| <img src="https://skillicons.dev/icons?i=tailwind" width="32" alt=""> | **Tailwind CSS** | Utility-first CSS framework |
-| <img src="https://skillicons.dev/icons?i=androidstudio" width="32" alt=""> | **Android Studio** | IDE for building Android apps |
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-161b22?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-161b22?style=for-the-badge&logo=vite&logoColor=A855F7)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-161b22?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
 
-### Data and machine learning
+**Data and machine learning**
 
-| | Name | What it is |
-|:-:|---|---|
-| <img src="https://skillicons.dev/icons?i=postgres" width="32" alt=""> | **PostgreSQL** | Relational database |
-| <img src="https://skillicons.dev/icons?i=elasticsearch" width="32" alt=""> | **Elasticsearch** | Search and analytics engine |
-| <img src="https://skillicons.dev/icons?i=rabbitmq" width="32" alt=""> | **RabbitMQ** | Message broker for communication between services |
-| <img src="https://skillicons.dev/icons?i=tensorflow" width="32" alt=""> | **TensorFlow** | Framework for training neural networks |
-| <img src="https://skillicons.dev/icons?i=sklearn" width="32" alt=""> | **scikit-learn** | Library for classical machine learning |
-| <img src="https://skillicons.dev/icons?i=opencv" width="32" alt=""> | **OpenCV** | Computer vision library |
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=6C9BD2)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-161b22?style=for-the-badge&logo=elasticsearch&logoColor=00BFB3)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161b22?style=for-the-badge&logo=rabbitmq&logoColor=FF6600)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161b22?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=8B5CF6)
 
-### DevOps and infrastructure
+**DevOps and infrastructure**
 
-| | Name | What it is |
-|:-:|---|---|
-| <img src="https://skillicons.dev/icons?i=docker" width="32" alt=""> | **Docker** | Packages and runs applications in containers |
-| <img src="https://skillicons.dev/icons?i=terraform" width="32" alt=""> | **Terraform** | Defines infrastructure as code |
-| <img src="https://skillicons.dev/icons?i=azure" width="32" alt=""> | **Azure** | Microsoft's cloud platform |
-| <img src="https://skillicons.dev/icons?i=nginx" width="32" alt=""> | **Nginx** | Web server and reverse proxy |
-| <img src="https://skillicons.dev/icons?i=prometheus" width="32" alt=""> | **Prometheus** | Metrics collection and alerting |
-| <img src="https://skillicons.dev/icons?i=grafana" width="32" alt=""> | **Grafana** | Dashboards for monitoring data |
+![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Terraform](https://img.shields.io/badge/Terraform-161b22?style=for-the-badge&logo=terraform&logoColor=844FBA)
+![Azure](https://img.shields.io/badge/Azure-161b22?style=for-the-badge)
+![Nginx](https://img.shields.io/badge/Nginx-161b22?style=for-the-badge&logo=nginx&logoColor=009639)
+![Prometheus](https://img.shields.io/badge/Prometheus-161b22?style=for-the-badge&logo=prometheus&logoColor=E6522C)
+![Grafana](https://img.shields.io/badge/Grafana-161b22?style=for-the-badge&logo=grafana&logoColor=F46800)
 
-### Development environment
+**Development environment**
 
-| | Name | What it is |
-|:-:|---|---|
-| <img src="https://skillicons.dev/icons?i=linux" width="32" alt=""> | **Linux** | Open-source operating system kernel |
-| <img src="https://skillicons.dev/icons?i=arch" width="32" alt=""> | **Arch Linux** | Rolling-release Linux distribution |
-| <img src="https://skillicons.dev/icons?i=neovim" width="32" alt=""> | **Neovim** | Keyboard-driven text editor |
-| <img src="https://skillicons.dev/icons?i=git" width="32" alt=""> | **Git** | Version control |
+![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-161b22?style=for-the-badge&logo=archlinux&logoColor=1793D1)
+![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032)
 
-### Security
+**Security**
 
-| Name | What it is |
-|---|---|
-| **SonarQube** | Static analysis of code quality and security |
-| **CodeQL** | Static analysis that queries code to find vulnerabilities |
-| **OWASP ZAP** | Dynamic security scanner for web applications |
-| **OWASP Dependency-Check** | Finds known vulnerabilities in dependencies |
-| **DFIR-IRIS** | Case management for incident response |
-| **MISP** | Platform for sharing threat intelligence |
+![SonarQube](https://img.shields.io/badge/SonarQube-161b22?style=for-the-badge&logo=sonarqubeserver&logoColor=4E9BCD)
+![CodeQL](https://img.shields.io/badge/CodeQL-161b22?style=for-the-badge&logo=github&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-161b22?style=for-the-badge&logo=zap&logoColor=00549E)
+![OWASP Dependency-Check](https://img.shields.io/badge/OWASP%20Dependency--Check-161b22?style=for-the-badge&logo=owasp&logoColor=white)
+![DFIR-IRIS](https://img.shields.io/badge/DFIR--IRIS-161b22?style=for-the-badge)
+![MISP](https://img.shields.io/badge/MISP-161b22?style=for-the-badge)
 
-### Testing
+**Testing**
 
-| Name | What it is |
-|---|---|
-| **JUnit** | Unit testing for Java |
-| **Cucumber** | Behaviour-driven tests written in plain language |
-| **Playwright** | Browser automation for end-to-end tests |
-| **Selenium** | Browser automation for web testing |
-| **Testcontainers** | Runs real services in containers during tests |
-| **pytest** | Testing framework for Python |
+![JUnit](https://img.shields.io/badge/JUnit-161b22?style=for-the-badge&logo=junit5&logoColor=25A162)
+![Cucumber](https://img.shields.io/badge/Cucumber-161b22?style=for-the-badge&logo=cucumber&logoColor=23D96C)
+![Playwright](https://img.shields.io/badge/Playwright-161b22?style=for-the-badge)
+![Selenium](https://img.shields.io/badge/Selenium-161b22?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-161b22?style=for-the-badge)
+![pytest](https://img.shields.io/badge/pytest-161b22?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
 
-### Game development (small experiments)
+**Game development (small experiments)**
 
-| | Name | What it is |
-|:-:|---|---|
-| <img src="https://skillicons.dev/icons?i=godot" width="32" alt=""> | **Godot** | Open-source game engine |
-| <img src="https://skillicons.dev/icons?i=unity" width="32" alt=""> | **Unity** | Game engine using C# |
+![Godot](https://img.shields.io/badge/Godot-161b22?style=for-the-badge&logo=godotengine&logoColor=478CBF)
+![Unity](https://img.shields.io/badge/Unity-161b22?style=for-the-badge&logo=unity&logoColor=white)
 
 ## GitHub activity
 
