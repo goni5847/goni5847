@@ -1,8 +1,6 @@
 <div align="center">
 
-![Hi, I'm Goni](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1f6feb&text=Hi%2C%20I%27m%20Goni&fontColor=ffffff&fontSize=48&fontAlignY=35)
-
-![MSc Software Engineering at the University of Aveiro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=MSc+Software+Engineering+student;University+of+Aveiro%2C+Portugal)
+![Hi, I'm Goni](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1f6feb&text=Hi%2C%20I%27m%20Goni&fontColor=ffffff&fontSize=48&fontAlignY=33&desc=MSc%20Software%20Engineering%20%C2%B7%20University%20of%20Aveiro&descSize=18&descAlignY=55)
 
 gonmonfon@gmail.com
 
@@ -19,88 +17,37 @@ gonmonfon@gmail.com
 
 ## Stack I've used
 
-**Languages (also MIPS assembly)**
+### Languages
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=py" width="48" alt=""><br><sub>Python</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=java" width="48" alt=""><br><sub>Java</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=rust" width="48" alt=""><br><sub>Rust</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=c" width="48" alt=""><br><sub>C</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts" width="48" alt=""><br><sub>TypeScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js" width="48" alt=""><br><sub>JavaScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=bash" width="48" alt=""><br><sub>Bash</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=matlab" width="48" alt=""><br><sub>MATLAB</sub></td>
-  </tr>
-</table>
+<img src="assets/stack/languages.svg" width="840" alt="Python, Java, Rust, C, MIPS Assembly, TypeScript, JavaScript, Bash, MATLAB, ANTLR4">
 
-**Backend and frontend**
+### Backend and frontend
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=spring" width="48" alt=""><br><sub>Spring Boot</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=fastapi" width="48" alt=""><br><sub>FastAPI</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=flask" width="48" alt=""><br><sub>Flask</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react" width="48" alt=""><br><sub>React</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt=""><br><sub>Next.js</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vite" width="48" alt=""><br><sub>Vite</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt=""><br><sub>Tailwind CSS</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=androidstudio" width="48" alt=""><br><sub>Android Studio</sub></td>
-  </tr>
-</table>
+<img src="assets/stack/web.svg" width="840" alt="Spring Boot, FastAPI, Flask, React, Next.js, Vite, Tailwind CSS, Android Studio">
 
-**Data and machine learning**
+### Data and machine learning
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt=""><br><sub>PostgreSQL</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=elasticsearch" width="48" alt=""><br><sub>Elasticsearch</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=rabbitmq" width="48" alt=""><br><sub>RabbitMQ</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" alt=""><br><sub>TensorFlow</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=sklearn" width="48" alt=""><br><sub>scikit-learn</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=opencv" width="48" alt=""><br><sub>OpenCV</sub></td>
-  </tr>
-</table>
+<img src="assets/stack/data.svg" width="840" alt="PostgreSQL, Elasticsearch, RabbitMQ, TensorFlow, scikit-learn, OpenCV">
 
-**DevOps and infrastructure**
+### DevOps and infrastructure
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" width="48" alt=""><br><sub>Docker</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=terraform" width="48" alt=""><br><sub>Terraform</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=azure" width="48" alt=""><br><sub>Azure</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nginx" width="48" alt=""><br><sub>Nginx</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=prometheus" width="48" alt=""><br><sub>Prometheus</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=grafana" width="48" alt=""><br><sub>Grafana</sub></td>
-  </tr>
-</table>
+<img src="assets/stack/devops.svg" width="840" alt="Docker, Terraform, Azure, Nginx, Prometheus, Grafana">
 
-**Development environment**
+### Development environment
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=linux" width="48" alt=""><br><sub>Linux</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=arch" width="48" alt=""><br><sub>Arch Linux</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=git" width="48" alt=""><br><sub>Git</sub></td>
-  </tr>
-</table>
+<img src="assets/stack/environment.svg" width="840" alt="Linux, Arch Linux, Git">
 
-**Security:** SonarQube · CodeQL · OWASP ZAP · OWASP Dependency-Check · DFIR-IRIS · MISP
+### Security
 
-**Testing:** JUnit · Cucumber · Playwright · Selenium · Testcontainers · pytest
+<img src="assets/stack/security.svg" width="840" alt="SonarQube, CodeQL, OWASP ZAP, Dependency-Check, DFIR-IRIS, MISP">
 
-**Game development (small experiments)**
+### Testing
 
-<table>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=godot" width="48" alt=""><br><sub>Godot</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=unity" width="48" alt=""><br><sub>Unity</sub></td>
-  </tr>
-</table>
+<img src="assets/stack/testing.svg" width="840" alt="JUnit, Cucumber, Playwright, Selenium, Testcontainers, pytest">
+
+### Game development (small experiments)
+
+<img src="assets/stack/games.svg" width="840" alt="Godot, Unity">
 
 ## GitHub activity
 
