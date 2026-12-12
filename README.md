@@ -4,20 +4,20 @@
 
 ![MSc Software Engineering at the University of Aveiro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=MSc+Software+Engineering+student;University+of+Aveiro%2C+Portugal)
 
-📫 gonmonfon@gmail.com
+gonmonfon@gmail.com
 
 </div>
 
-## 👨‍💻 About me
+## About me
 
-- 🎓 MSc student in Software Engineering at the University of Aveiro
-- ⚙️ Really into operating systems, especially systems programming, which I'm learning alongside Rust
-- 🔐 I enjoy DevSecOps and have worked with SAST and DAST tools
-- 🤖 Very keen on machine learning
-- ♻️ Infrastructure is a recent discovery. I like giving old devices a new life: I believe any device can be repurposed for anything
-- 🎮 Trying out game development with Godot and Unity
+- MSc student in Software Engineering at the University of Aveiro
+- Focused on operating systems, particularly systems programming, which I'm learning alongside Rust
+- Interested in DevSecOps, with experience using SAST and DAST tools
+- Strong interest in machine learning
+- Recently started exploring infrastructure, including repurposing older hardware: I believe any device can be given a new use
+- Experimenting with game development in Godot and Unity
 
-## 🧰 Stack I've used
+## Stack I've used
 
 **Languages** (also MIPS assembly)
 
@@ -47,7 +47,7 @@
 
 **Testing:** JUnit · Cucumber · Playwright · Selenium · Testcontainers · pytest
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
 
